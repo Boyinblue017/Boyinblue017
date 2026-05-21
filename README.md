@@ -1,5 +1,5 @@
 
-# 💫 About Me:
+# About Me:
 Data Scientist | web Developer<br>Human by day, also human by night
 
 
